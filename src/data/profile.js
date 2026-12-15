@@ -10,10 +10,11 @@ export const profile = {
   photo: 'profile.jpg', // lives in /public
   location: 'Bengaluru, India',
   summary:
-    'Frontend engineer with two years of experience building Angular applications for multinational clients in IT service management, asset management and procurement. I take features from first wireframe to production build, and I also contribute to the Spring Boot backend behind them. I moved into engineering from analytics, so I pay attention to what the data on a screen actually tells the person using it.',
+    'Frontend engineer with two years of experience building Angular applications for enterprise clients in IT-asset leasing, IT service management and procurement. I gather requirements directly with clients and take features from wireframe to production, including the Spring Boot APIs behind them. A background in business analytics helps me design screens around the decisions their users need to make.',
   about: [
-    'I build enterprise web apps that stay fast and secure at scale: IT-asset leasing with IFRS lease accounting, vendor portals with RFx and reverse auctions, ITSM suites with SLA tracking and knowledge bases, and network-monitoring dashboards.',
-    'I started two products from the first commit (ezNMS and ezNexus) on Angular standalone architecture, built a third (BEFIT) on my own from frontend to backend, and I am the largest frontend contributor on two more (DAAS and ezVMS), which run across several enterprise client deployments.',
+    'I build enterprise web applications: IT-asset leasing with IFRS lease accounting and supplier punch-out, vendor portals with RFx and reverse auctions, ITSM suites with SLA tracking and knowledge bases, and network-monitoring dashboards.',
+    'I set up the frontends of ezNMS and ezNexus on Angular standalone architecture, built BEFIT end to end from frontend to backend, and develop core modules of DAAS and ezVMS, both of which are deployed for several enterprise clients.',
+    'I also work directly with clients. On DAAS, I take part in requirement-gathering calls for a client deployment and for the demo environment, and turn the agreed workflows into working features.',
     'My background is in agricultural engineering, an MBA in agribusiness and a PG program in business analytics. That path pushes me to work out the business problem before I start writing code.',
   ],
   stats: [
@@ -40,15 +41,17 @@ export const experience = [
     period: 'Oct 2024 – Present',
     current: true,
     points: [
-      'Largest frontend contributor to DAAS, an IT-asset leasing platform (about 44% of commits): built contract novation, PO amendments, the IFRS posting screens and GRN approval, and split the extension, return, buyout and settlement flow into separate screens.',
-      'Built the frontend of DAAS’s “Download Box”: report exports run in the background, and users collect them from one panel that shows their quota and when each link expires. Wired into about 35 export screens.',
-      'Lead frontend developer on ezVMS, a vendor management system with buyer and supplier portals: top contributor to the core product and main frontend developer on two of its five client versions, across RFx, reverse auctions, procure-to-pay and quality modules.',
-      'Made the first commit on ezNMS and ezNexus: built ezNMS’s 7 monitoring dashboards, and assembled ezNexus, a 14-module IT management platform with role-based navigation, from new code and modules reused from our other products.',
-      'Built BEFIT / FITBOT on my own, end to end: a WhatsApp fitness assistant on the Meta Cloud API with signed webhooks and daily check-ins, an Angular 19 portal for members, organizations and admins, and the Spring Boot 3.5 API behind both.',
+      'On DAAS, an IT-asset leasing product deployed for several enterprise clients, built contract novation, PO amendments, IFRS posting, GRN approval, and the lease extension, return, buyout and settlement screens.',
+      'Gathered requirements in client calls for a client deployment and the DAAS demo environment, and turned the agreed workflows into delivered features.',
+      'Built DAAS procurement and integration features: OCI punch-out to supplier catalogues, procurement requests through to checkout, Blanket POs, a Product Master and ServiceNow CMDB sync screens.',
+      'Built the DAAS “Download Box” for background report exports, with per-user quotas and expiring links, used by about 35 export screens.',
+      'Developed RFx, reverse-auction, procure-to-pay and quality modules for ezVMS, a vendor management system with buyer and supplier portals, on the core product and two of its five client versions.',
+      'Set up the Angular standalone frontends of ezNMS (7 monitoring dashboards) and ezNexus, a 14-module IT management platform with role-based navigation.',
+      'Designed and built BEFIT / FITBOT end to end: a WhatsApp fitness assistant on the Meta Cloud API, an Angular 19 portal for members, organizations and admins, and the Spring Boot 3.5 API.',
       'Built the SLA/OLA, knowledge base and 8 ECharts dashboards for ezHelpDesk (ITSM), and rebuilt the helpdesk/SLA ticketing module in a client’s asset-management app.',
-      'On the Source-to-Pay platform, took the app to 7 languages, fixed and extended the sourcing-request, RFP and auction screens, and added session auto-logout with Keycloak.',
-      'Built the backend half of my own features in Java 17 / Spring Boot 3: about 50 DAAS reporting, dashboard and master-data endpoints, VMS client/project masters and a reminder scheduler, and an SSO bridge that logs VMS users into the helpdesk product.',
-      'Worked on auth across products (Keycloak, JWT refresh, Azure AD SSO) and set up Azure Pipelines CI for 14 frontend and 2 backend repos.',
+      'Added 7-language support to the Source-to-Pay platform, extended its sourcing-request, RFP and auction screens, and added Keycloak session auto-logout.',
+      'Developed the Spring Boot 3 (Java 17) APIs behind my features: about 50 DAAS reporting, dashboard and master-data endpoints, VMS masters with a reminder scheduler, and SSO from VMS into the helpdesk product.',
+      'Implemented authentication across products (Keycloak, a server-side BFF session mode, JWT refresh, Azure AD SSO) and set up Azure Pipelines CI for 14 frontend and 2 backend repos.',
     ],
     tags: ['Angular 18', 'TypeScript', 'RxJS', 'ECharts', 'Keycloak', 'Azure Pipelines', 'Spring Boot'],
   },
@@ -98,9 +101,9 @@ export const projects = [
     id: 'befit',
     title: 'BEFIT / FITBOT — WhatsApp Fitness & Nutrition Platform',
     category: 'Professional',
-    client: 'Product · ezAtlas · Built solo, full stack',
+    client: 'Product · ezAtlas · Full-stack developer',
     summary:
-      'Fitness and nutrition platform that members use through FITBOT, a WhatsApp assistant, and a web portal for members, organizations and admins. I built both halves on my own: the Angular 19 portal and the Spring Boot API with the WhatsApp Cloud API integration.',
+      'Fitness and nutrition platform that members use through FITBOT, a WhatsApp assistant, and a web portal for members, organizations and admins. I designed and built both parts: the Angular 19 portal and the Spring Boot API with the WhatsApp Cloud API integration.',
     stack: ['Angular 19', 'Signals', 'ECharts', 'Java 21', 'Spring Boot 3.5', 'Spring Data JPA', 'H2 / PostgreSQL', 'WhatsApp Cloud API', 'OpenAPI / Swagger', 'Azure Pipelines'],
     highlights: [
       'FITBOT on WhatsApp: menu, today’s plan, meals and workouts, and logging water, weight and sleep by text or one-tap buttons',
@@ -113,7 +116,7 @@ export const projects = [
     details: [
       {
         heading: 'Scope',
-        body: 'Sole developer on both repositories. 12 REST controllers with 36 endpoints over 15 JPA entities on the backend, and 67 standalone components in 12 lazy-loaded feature areas on the frontend.',
+        body: 'Designed and developed both repositories. 12 REST controllers with 36 endpoints over 15 JPA entities on the backend, and 67 standalone components in 12 lazy-loaded feature areas on the frontend.',
       },
       {
         heading: 'Frontend (Angular 19)',
@@ -140,23 +143,44 @@ export const projects = [
     id: 'daas',
     title: 'DAAS — Device-as-a-Service Leasing Platform',
     category: 'Professional',
-    client: 'Enterprise IT clients · ezAtlas · Largest frontend contributor',
+    client: 'One product, multiple enterprise clients · ezAtlas · Frontend developer',
     summary:
-      'Enterprise IT-asset leasing platform covering procurement, the lease contract lifecycle, IFRS lease accounting postings to SAP, AP/AR schedules and reporting. I am the largest frontend contributor, with about 44% of the commits.',
-    stack: ['Angular 18', 'RxJS', 'Keycloak', 'Server-Sent Events', 'ECharts', 'Java 17', 'Spring Boot 3', 'Spring Data JPA', 'PostgreSQL', 'Apache POI'],
+      'Enterprise IT-asset leasing product covering procurement, the lease contract lifecycle, IFRS lease accounting postings to SAP, AP/AR schedules and reporting. It is a single product deployed for several enterprise clients, each with its own branding, Keycloak realm and builds, plus a demo environment. Alongside development, I take part in requirement-gathering calls for a client deployment and for the demo environment.',
+    stack: ['Angular 18', 'RxJS', 'Keycloak / BFF auth', 'OCI punch-out', 'ServiceNow CMDB', 'ECharts', 'Server-Sent Events', 'Java 17', 'Spring Boot 3', 'Spring Data JPA', 'PostgreSQL', 'Apache POI'],
     highlights: [
-      'AP lease lifecycle: built novation and PO amendments, and split extension, return, buyout, settlement and knock-off into separate screens that I extended',
+      'Client requirements: requirement-gathering calls for a client deployment and the demo environment, turned into screen flows and delivered features',
+      'AP lease lifecycle: novation and PO amendments, plus separate extension, return, buyout, settlement and knock-off screens',
       'IFRS posting and AP journal-entry screens, with live SSE progress for posting jobs, reversals and SAP export',
-      '“Download Box” for background exports (frontend): job list, per-user quota display and expiring download links, wired into about 35 export screens',
-      'PO → GRN: PO amendments, GRN approval with partial acceptance and serial numbers, and exhibit-based GRN approval',
-      'Worked on 24 of the 38 AP/AR report screens and built 9 of them, with server-side search, pagination and Excel export',
-      'Keycloak SSO with group- and role-based access on approval screens',
-      'Full stack: built the Spring Boot reporting, dashboard and master-data APIs behind my own screens (about 50 endpoints)',
+      'Procurement: OCI punch-out to supplier catalogues with cart return, procurement requests through to checkout, and Blanket POs',
+      'ServiceNow CMDB screens: CI import, scheduled bulk sync with live progress, and pushing received serial numbers back to ServiceNow',
+      '“Download Box” for background exports: job list, per-user quotas and expiring download links, used by about 35 export screens',
+      'Built 9 AP/AR report screens and extended 15 more, with server-side search, pagination and Excel export',
+      'Full stack: Spring Boot reporting, dashboard and master-data APIs behind my screens (about 50 endpoints)',
     ],
     details: [
       {
         heading: 'Scope',
-        body: 'Largest contributor to the frontend, with about 44% of commits. I built about 80 components and 50 services, and set up the second client deployment with its own branding, Keycloak realm and environment builds.',
+        body: 'About 80 components and 60 services in the current frontend. I also set up a second client deployment with its own branding, Keycloak realm and environment builds.',
+      },
+      {
+        heading: 'Client deployments',
+        body: [
+          'One product with a separate build for each client and a demo environment, each with its own branding, Keycloak realm and backend',
+          'Requirement-gathering calls with a client team and for the demo environment; I turn the agreed workflows into screens and features',
+        ],
+      },
+      {
+        heading: 'Procurement & integrations',
+        body: [
+          'OCI punch-out: supplier OCI configuration with a test punch-out, catalogue launch from procurement requests (including suppliers that answer with an HTML form), and cart return grouped by punch-out session',
+          'Procurement requests through to checkout and order status, Blanket POs, vendor PO mapping and client PO autofill',
+          'Client and supplier subsidiaries carried through POs, GRN and contracts, and a Product Master with attributes and linked accessories',
+          'ServiceNow CMDB: import a CI by serial number, sys_id or name, scheduled sync with history and per-job errors, and inventory sync actions',
+        ],
+      },
+      {
+        heading: 'Authentication',
+        body: 'Keycloak SSO with group- and role-based screen access, and a server-side BFF session mode where the server holds the tokens and the browser keeps only an HttpOnly session cookie, with a CSRF header on writes. Includes recovery from API outages and logout across tabs.',
       },
       {
         heading: 'Lease accounting',
@@ -171,7 +195,7 @@ export const projects = [
         body: [
           'Activity-freeze window screens (schedules, status and audit)',
           'Demand forecast, catalogue/marketplace, store requests and non-inventory POs',
-          'Inventory, receipts, delivery and AP/AR dashboards with drill-throughs, asset ageing and lease-expiry views',
+          'Inventory, receipts, delivery, lease revenue and AP expense dashboards with drill-down reports, asset ageing and lease-expiry views',
           'Security hardening (HTML-injection guards, 401 re-login loop fix) and Azure Pipelines multi-environment builds',
         ],
       },
@@ -191,9 +215,9 @@ export const projects = [
     id: 'ezvms',
     title: 'ezVMS — Vendor Management System',
     category: 'Professional',
-    client: 'Core product + 5 client versions · ezAtlas · Lead frontend developer',
+    client: 'Core product + 5 client versions · ezAtlas · Frontend developer',
     summary:
-      'Buyer and supplier portals covering supplier onboarding, RFx and reverse auctions, purchase orders through invoices, and quality management. I joined on day two and became the top contributor to the core product and the main frontend developer on two of its client versions.',
+      'Buyer and supplier portals covering supplier onboarding, RFx and reverse auctions, purchase orders through invoices, and quality management. I have worked on it since its first week, on the core product and on two of its client versions.',
     stack: ['Angular 18 Standalone', 'Dashonic', 'ECharts', 'JWT', 'Azure AD SSO', 'SheetJS (xlsx)', 'Spring Boot 3', 'PostgreSQL'],
     highlights: [
       'Masters framework (UOM, category, item, tax, payment terms and more) with API integration',
@@ -201,7 +225,7 @@ export const projects = [
       'Procure-to-pay: PO amend, short-close and cancel, delivery schedules, ASN, inward, e-way bill and invoices on both portals',
       'Auth: JWT with token refresh, Azure AD SSO login, account lock and inactivity auto-logout',
       'Quality modules: step-wise corrective-action (DPCAR) workflows, SQA and supplier audits',
-      'Forecast dashboard, first prototyped as a solo build and then merged into the product',
+      'Forecast dashboard, prototyped as a separate build and then merged into the product',
     ],
     details: [
       {
@@ -239,16 +263,16 @@ export const projects = [
     id: 'ezhelpdesk',
     title: 'ezHelpDesk — ITSM & Ticketing',
     category: 'Professional',
-    client: 'ITSM product · ezAtlas',
+    client: 'ITSM product · ezAtlas · Frontend developer',
     summary:
-      'ITIL-aligned service management suite, plus a lighter standalone ticketing portal. I built its SLA/OLA, knowledge base and dashboard modules and later maintained the ticketing portal on my own.',
+      'ITIL-aligned service management suite, plus a lighter standalone ticketing portal. I built its SLA/OLA, knowledge base and dashboard modules, and later maintained the ticketing portal.',
     stack: ['Angular 18', 'ECharts', 'ngx-echarts', 'Reactive Forms', 'ng-bootstrap', 'RxJS'],
     highlights: [
       'SLA/OLA module: global and client-specific SLAs, business hours, escalation, penalties, breach register and compliance',
       '8 ECharts dashboards: executive, NOC (role-based), SLA, incident, change, problem, knowledge and ticketing overviews',
       'Knowledge base with a draft → review → approve → publish workflow and search',
       'Ticket lifecycle: tabbed update form, parent/child incidents, reopen, watchers and multi-file attachments',
-      'Sole developer on the standalone ticketing portal from Jan to Apr 2026',
+      'Maintained and extended the standalone ticketing portal from January to April 2026',
     ],
     details: [
       {
@@ -267,9 +291,9 @@ export const projects = [
     id: 'ams-helpdesk',
     title: 'Helpdesk & SLA Module — Client Asset-Management App',
     category: 'Professional',
-    client: 'Client build · ezAtlas · Module owner',
+    client: 'Client build · ezAtlas · Helpdesk module developer',
     summary:
-      'Helpdesk ticketing module inside a client’s build of ezAtlas’s fixed-asset management app. Other developers built the asset-management product itself. I rebuilt the ticketing module, wrote about 90% of its current code, and took it to production between January and May 2026.',
+      'Helpdesk ticketing module inside a client’s build of ezAtlas’s fixed-asset management app. Other developers built the asset-management product itself. I rebuilt the ticketing module and took it to production between January and May 2026.',
     stack: ['Angular 18', 'Reactive Forms', 'ECharts', 'ng-select', 'Spring Boot', 'Azure Pipelines'],
     highlights: [
       'Helpdesk ticketing: new ticket, list and detail views with dynamic tabbed forms, child incidents, activity history and attachments',
@@ -284,9 +308,9 @@ export const projects = [
     id: 'eznexus',
     title: 'ezNexus — Unified IT Management Platform',
     category: 'Professional',
-    client: 'Next-gen product · ezAtlas · Built from the first commit',
+    client: 'Next-gen product · ezAtlas · Frontend developer',
     summary:
-      'A single Angular app that brings ITOM, ITSM, ITAM, SLA, leasing, purchase requests, risk, projects and analytics together under one shell with role-based navigation. I made the initial commit and nearly every commit after it. About half the code is new; the rest is modules from our DAAS, asset-management and ezNMS codebases that I integrated.',
+      'A single Angular app that brings ITOM, ITSM, ITAM, SLA, leasing, purchase requests, risk, projects and analytics together under one shell with role-based navigation. I set up the application and developed it: about half the code is new, and the rest is modules from our DAAS, asset-management and ezNMS codebases that I integrated.',
     stack: ['Angular 18 Standalone', 'Functional interceptors', 'ECharts', 'ApexCharts', 'FullCalendar'],
     highlights: [
       '14 lazy-loaded route groups, about 320 standalone components and a central navigation config',
@@ -300,9 +324,9 @@ export const projects = [
     id: 'eznms',
     title: 'ezNMS — Network & IT Operations Monitoring',
     category: 'Professional',
-    client: 'Product · ezAtlas · Built from the first commit',
+    client: 'Product · ezAtlas · Frontend developer',
     summary:
-      'Network and IT-operations monitoring frontend that I started from the first commit on the Dashonic template with Angular standalone components. It later grew into a wider product: I merged in ticketing and leasing modules from our other products, and teammates added the asset-management base, SLA setup and masters.',
+      'Network and IT-operations monitoring frontend that I set up on the Dashonic template with Angular standalone components. It later grew into a wider product: I merged in ticketing and leasing modules from our other products, and teammates added the asset-management base, SLA setup and masters.',
     stack: ['Angular 18', 'Dashonic', 'ECharts (incl. geo maps)'],
     highlights: [
       '7 monitoring dashboards: network, server performance, traffic, devices, cloud, patches and certificates',
@@ -315,7 +339,7 @@ export const projects = [
     id: 's2p',
     title: 'Source-to-Pay e-Procurement Platform',
     category: 'Professional',
-    client: 'Global procurement product · ezAtlas · My first project',
+    client: 'Global procurement product · ezAtlas · Frontend developer',
     summary:
       'Enterprise sourcing and procurement app for buyers, vendors and approvers. It covers sourcing requests, RFP/RFQ with technical and commercial bids, negotiation, reverse auctions and reports. Version 2 added catalogue, cart, POs and contracts.',
     stack: ['Angular 16', 'ngx-translate', 'Keycloak', 'RxJS', 'ApexCharts', 'xlsx', 'jsPDF'],
@@ -425,6 +449,7 @@ export const skills = [
     group: 'Security & Access',
     items: [
       'Keycloak',
+      'BFF session auth',
       'OAuth2 / OIDC',
       'JWT',
       'SSO (Azure AD)',
@@ -465,12 +490,13 @@ export const skills = [
       // 'Jasmine',
       // 'Karma',
       'Agile / Scrum',
+      'Client requirement gathering',
       'i18n',
     ],
   },
   {
     group: 'Domain',
-    items: ['ITSM / ITIL', 'ITOM / ITAM', 'IFRS lease accounting', 'Vendor management', 'RFx & reverse auctions', 'Source-to-Pay', 'Maker-checker approvals'],
+    items: ['ITSM / ITIL', 'ITOM / ITAM', 'IFRS lease accounting', 'Vendor management', 'RFx & reverse auctions', 'Source-to-Pay', 'OCI punch-out', 'ServiceNow CMDB', 'Maker-checker approvals'],
   },
 ]
 
