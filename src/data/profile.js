@@ -17,6 +17,20 @@ export const profile = {
     'I also work directly with clients. On DAAS, I take part in requirement-gathering calls for a client deployment and for the demo environment, and turn the agreed workflows into working features.',
     'My background is in agricultural engineering, an MBA in agribusiness and a PG program in business analytics. That path pushes me to work out the business problem before I start writing code.',
   ],
+  // CV only: the "Key Highlights" list near the top. Text in **double asterisks** prints in bold.
+  keyHighlights: [
+    'Delivered features across **8 enterprise products** at ezAtlas, from IT-asset leasing to ITSM and procurement.',
+    'Gathered requirements in **client calls** for a DAAS client deployment and its demo environment.',
+    'Designed and built **BEFIT / FITBOT end to end**: Angular 19 portal, Spring Boot 3.5 API (**36 endpoints, 74 tests**) and WhatsApp Cloud API integration.',
+    'Full-stack delivery: about **50 Spring Boot endpoints** for DAAS, and **Azure Pipelines CI for 16 repositories**.',
+  ],
+  // CV only: the short "Core Expertise" block; the full list is in `skills`
+  coreExpertise: [
+    { group: 'Frontend', items: ['Angular 18/19', 'TypeScript', 'RxJS', 'standalone components', 'reactive forms', 'ECharts dashboards'] },
+    { group: 'Enterprise domains', items: ['IT-asset leasing', 'IFRS lease accounting', 'procurement (RFx, auctions, OCI punch-out)', 'ITSM'] },
+    { group: 'Integration & security', items: ['Keycloak / OIDC', 'BFF session auth', 'Azure AD SSO', 'ServiceNow CMDB', 'WhatsApp Cloud API'] },
+    { group: 'Delivery', items: ['Spring Boot REST APIs', 'Azure Pipelines CI/CD', 'client requirement gathering', 'Agile / Scrum'] },
+  ],
   stats: [
     { value: '2+', label: 'Years in frontend' },
     { value: '8', label: 'Enterprise products' },
@@ -40,18 +54,58 @@ export const experience = [
     location: 'Bengaluru, India',
     period: 'Oct 2024 – Present',
     current: true,
-    points: [
-      'On DAAS, an IT-asset leasing product deployed for several enterprise clients, built contract novation, PO amendments, IFRS posting, GRN approval, and the lease extension, return, buyout and settlement screens.',
-      'Gathered requirements in client calls for a client deployment and the DAAS demo environment, and turned the agreed workflows into delivered features.',
-      'Built DAAS procurement and integration features: OCI punch-out to supplier catalogues, procurement requests through to checkout, Blanket POs, a Product Master and ServiceNow CMDB sync screens.',
-      'Built the DAAS “Download Box” for background report exports, with per-user quotas and expiring links, used by about 35 export screens.',
-      'Developed RFx, reverse-auction, procure-to-pay and quality modules for ezVMS, a vendor management system with buyer and supplier portals, on the core product and two of its five client versions.',
-      'Set up the Angular standalone frontends of ezNMS (7 monitoring dashboards) and ezNexus, a 14-module IT management platform with role-based navigation.',
-      'Designed and built BEFIT / FITBOT end to end: a WhatsApp fitness assistant on the Meta Cloud API, an Angular 19 portal for members, organizations and admins, and the Spring Boot 3.5 API.',
-      'Built the SLA/OLA, knowledge base and 8 ECharts dashboards for ezHelpDesk (ITSM), and rebuilt the helpdesk/SLA ticketing module in a client’s asset-management app.',
-      'Added 7-language support to the Source-to-Pay platform, extended its sourcing-request, RFP and auction screens, and added Keycloak session auto-logout.',
-      'Developed the Spring Boot 3 (Java 17) APIs behind my features: about 50 DAAS reporting, dashboard and master-data endpoints, VMS masters with a reminder scheduler, and SSO from VMS into the helpdesk product.',
-      'Implemented authentication across products (Keycloak, a server-side BFF session mode, JWT refresh, Azure AD SSO) and set up Azure Pipelines CI for 14 frontend and 2 backend repos.',
+    // Work grouped by product, newest first. Dates are my own commit history on each product.
+    groups: [
+      {
+        title: 'DAAS — IT-Asset Leasing Platform',
+        client: 'multi-client product',
+        period: 'Jun 2026 – Present',
+        points: [
+          'Gathered requirements in client calls for a client deployment and the demo environment, and turned the agreed workflows into delivered features.',
+          'Built contract novation, PO amendments, IFRS posting, GRN approval, and the lease extension, return, buyout and settlement screens.',
+          'Built procurement and integration features: OCI punch-out to supplier catalogues, procurement requests through to checkout, Blanket POs, a Product Master and ServiceNow CMDB sync screens.',
+          'Built the “Download Box” for background report exports, with per-user quotas and expiring links, used by about 35 export screens.',
+          'Added a server-side BFF session mode alongside Keycloak SSO, so tokens stay on the server and the browser holds only an HttpOnly cookie.',
+          'Developed about 50 Spring Boot reporting, dashboard and master-data endpoints behind my screens.',
+        ],
+      },
+      {
+        title: 'BEFIT / FITBOT — WhatsApp Fitness Platform',
+        period: 'Oct 2026',
+        points: [
+          'Designed and built the product end to end: a WhatsApp assistant on the Meta Cloud API with signed webhooks and daily check-ins, an Angular 19 portal for members, organizations and admins, and a Spring Boot 3.5 API with 36 endpoints and 74 tests.',
+        ],
+      },
+      {
+        title: 'ezVMS — Vendor Management System',
+        client: 'core product and 5 client versions',
+        period: 'May 2025 – Present',
+        points: [
+          'Developed RFx, reverse-auction, procure-to-pay and quality modules for the buyer and supplier portals, on the core product and two of its client versions.',
+          'Added JWT token refresh, Azure AD SSO and inactivity auto-logout, and built client/project masters, a reminder scheduler and SSO into the helpdesk product in Spring Boot.',
+        ],
+      },
+      {
+        title: 'ezHelpDesk — ITSM & Ticketing',
+        period: 'Nov 2025 – May 2026',
+        points: [
+          'Built the SLA/OLA module, knowledge base and 8 ECharts dashboards, and rebuilt the helpdesk/SLA ticketing module in a client’s asset-management app.',
+        ],
+      },
+      {
+        title: 'ezNMS & ezNexus — IT Monitoring and Management',
+        period: 'Jun 2025 – May 2026',
+        points: [
+          'Set up both Angular standalone frontends: ezNMS with 7 monitoring dashboards, and ezNexus, a 14-module IT management platform with role-based navigation.',
+        ],
+      },
+      {
+        title: 'Source-to-Pay e-Procurement Platform',
+        period: 'Oct 2024 – Jun 2025',
+        points: [
+          'Added 7-language support, extended the sourcing-request, RFP and auction screens, and added Keycloak session auto-logout.',
+        ],
+      },
     ],
     tags: ['Angular 18', 'TypeScript', 'RxJS', 'ECharts', 'Keycloak', 'Azure Pipelines', 'Spring Boot'],
   },

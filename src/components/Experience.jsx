@@ -18,11 +18,29 @@ export default function Experience() {
                 </div>
                 <span className={`badge ${job.current ? 'badge--accent' : ''}`}>{job.period}</span>
               </div>
-              <ul className="bullets">
-                {job.points.map((pt, i) => (
-                  <li key={i}>{pt}</li>
-                ))}
-              </ul>
+              {job.points && (
+                <ul className="bullets">
+                  {job.points.map((pt, i) => (
+                    <li key={i}>{pt}</li>
+                  ))}
+                </ul>
+              )}
+              {job.groups?.map((g) => (
+                <div key={g.title} className="job__group">
+                  <div className="job__group-head">
+                    <h4>
+                      {g.title}
+                      {g.client && <span className="muted"> · {g.client}</span>}
+                    </h4>
+                    {g.period && <span className="muted small">{g.period}</span>}
+                  </div>
+                  <ul className="bullets">
+                    {g.points.map((pt, i) => (
+                      <li key={i}>{pt}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
               <div className="chips">
                 {job.tags.map((t) => (
                   <span key={t} className="chip">{t}</span>

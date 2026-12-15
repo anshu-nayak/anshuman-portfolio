@@ -477,6 +477,17 @@ button { font: inherit; cursor: pointer; }
 }
 .job__head h3 { font-size: 1.15rem; }
 .job__company { margin: 4px 0 0; font-weight: 500; }
+.job__group-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2px 16px;
+  margin-bottom: 6px;
+}
+.job__group-head h4 { font-size: 1rem; font-weight: 600; }
+.job__group-head h4 .muted { font-weight: 500; }
+.job__group .bullets { margin-bottom: 14px; }
 
 /* ---------- Projects ---------- */
 .filters {
